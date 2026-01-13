@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+.dashboard-menu {
+    @apply block bg-white rounded-xl p-6 shadow-md 
+           hover:shadow-lg transition;
+}
+
+.dashboard-menu h4 {
+    @apply text-lg font-semibold;
+}
+
+.dashboard-menu p {
+    @apply text-sm text-gray-500 mt-1;
+}
